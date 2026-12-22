@@ -1,0 +1,20 @@
+{
+  "name": "smartstudy",
+  "version": "1.0.0",
+  "description": "SmartStudy — Colorful AI-powered interactive learning platform for Classes 6 to 12 & onwards.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "education",
+    "smartstudy",
+    "quiz",
+    "ai-tutor",
+    "learning-platform"
+  ],
+  "license": "MIT"
+}
